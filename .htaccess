@@ -1,4 +1,9 @@
 RewriteEngine On
+# Anciennes adresses du site Wix encore connues de Google -> nouvelles pages (301)
+RewriteRule ^contact-8/?$ https://www.rm-agencement.fr/contact.html [NC,L,R=301]
+RewriteRule ^nos-prestations/?$ https://www.rm-agencement.fr/ [NC,L,R=301]
+RewriteRule ^salle-de-bain/?$ https://www.rm-agencement.fr/salles-de-bain.html [NC,L,R=301]
+RewriteRule ^mentions-l.{1,2}gales-1/?$ https://www.rm-agencement.fr/mentions-legales.html [NC,L,R=301]
 # HTTPS
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://www.rm-agencement.fr%{REQUEST_URI} [L,R=301]
